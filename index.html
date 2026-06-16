@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMC Tech Crew | B.Tech Business Portfolio — Lachoo Memorial College</title>
+  <meta name="description"
+    content="Business portfolio of B.Tech students from Lachoo Memorial College, Jodhpur — Bhavik Tak, Priyanshu Rajpurohit, Bhavishy Sankhla. Featuring CampusFix and IBM AI Certifications." />
+  <meta name="keywords" content="Lachoo Memorial College, B.Tech, Portfolio, CampusFix, IBM AI, Jodhpur, Rajasthan" />
+  <meta name="author" content="LMC Tech Crew" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ── LOADING SCREEN ─────────────────────────────────────── -->
+  <div id="loader" class="loader">
+    <div class="loader-hex-wrap">
+      <div class="loader-hex"></div>
+      <div class="loader-hex"></div>
+      <div class="loader-hex"></div>
+    </div>
+    <p class="loader-label">LMC<span class="accent">TECH</span></p>
+    <div class="loader-bar">
+      <div class="loader-progress" id="loaderProgress"></div>
+    </div>
+  </div>
+  <!-- ── CUSTOM CURSOR ──────────────────────────────────────── -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <!-- ── ANIMATED BG GRID ───────────────────────────────────── -->
+  <canvas id="bgCanvas"></canvas>
+  <!-- ── NAVBAR ─────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="navLogo">
+        <span class="logo-bracket">[</span>LMC<span class="logo-accent">TECH</span><span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
+        <li><a href="#team" class="nav-link" data-text="Team">Team</a></li>
+        <li><a href="#profiles" class="nav-link" data-text="Profiles">Profiles</a></li>
+        <li><a href="#projects" class="nav-link" data-text="Projects">Projects</a></li>
+        <li><a href="#campusfix" class="nav-link" data-text="CampusFix">CampusFix</a></li>
+        <li><a href="#ibm" class="nav-link" data-text="IBM AI">IBM AI</a></li>
+        <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <!-- ── HERO ───────────────────────────────────────────────── -->
+  <section id="home" class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Lachoo Memorial College of Science &amp; Technology
+      </div>
+      <h1 class="hero-title reveal-up">
+        <span class="title-line">We Build</span>
+        <span class="title-line gradient-text">The Future</span>
+      </h1>
+      <p class="hero-sub reveal-up">
+        A team of B.Tech Computer Science students from Jodhpur, Rajasthan — crafting real-world technology solutions,
+        one project at a time.
+      </p>
+      <div class="hero-tags reveal-up">
+        <span class="hero-tag">Web Development</span>
+        <span class="hero-tag">Data Science</span>
+        <span class="hero-tag">AI &amp; IBM</span>
+        <span class="hero-tag">CampusTech</span>
+      </div>
+      <div class="hero-cta reveal-up">
+        <a href="#team" class="btn btn-primary" id="heroMeetTeam">
+          <span>Meet The Team</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#campusfix" class="btn btn-ghost" id="heroViewProject">View CampusFix</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hex-grid">
+        <div class="hex h1 active"><span>BT</span></div>
+        <div class="hex h2 active"><span>PR</span></div>
+        <div class="hex h3 active"><span>BS</span></div>
+        <div class="hex h4"><span>AI</span></div>
+        <div class="hex h5"><span>CF</span></div>
+        <div class="hex h6"><span>LMC</span></div>
+        <div class="hex h7"><span>CSE</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-track">
+        <div class="scroll-thumb"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+  <!-- ── STATS BAND ─────────────────────────────────────────── -->
+  <div class="stats-band">
+    <div class="stats-band-inner">
+      <div class="stat-box">
+        <span class="stat-num" data-target="3">0</span>
+        <span class="stat-lbl">Team Members</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-box">
+        <span class="stat-num" data-target="5">0</span>
+        <span class="stat-lbl">Projects Built</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-box">
+        <span class="stat-num" data-target="8">0</span>
+        <span class="stat-lbl">IBM AI Courses</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-box">
+        <span class="stat-num" data-target="2025">0</span>
+        <span class="stat-lbl">Batch Year</span>
+      </div>
+    </div>
+  </div>
+  <!-- ── TEAM ───────────────────────────────────────────────── -->
+  <section id="team" class="section team-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Crew</p>
+        <h2 class="section-title">Meet The <span class="gradient-text">Team</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="team-grid">
+        <!-- Bhavik -->
+        <div class="member-card animate-in" id="memberBhavik">
+          <div class="member-card-glow"></div>
+          <div class="member-avatar-wrap">
+            <div class="member-avatar">
+              <div class="avatar-hex">BT</div>
+            </div>
+            <div class="member-status online"></div>
+          </div>
+          <div class="member-info">
+            <h3 class="member-name">Bhavik Tak</h3>
+            <p class="member-role">Frontend Developer &amp; Designer</p>
+            <p class="member-bio">Crafting premium digital experiences with gold-standard precision. Specializes in
+              high-end responsive web interfaces and luxury UI systems.</p>
+            <div class="member-skills">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>UI/UX</span><span>React</span>
+            </div>
+            <div class="member-links">
+              <a href="mailto:btak82333@gmail.com" class="member-link-btn" aria-label="Email Bhavik">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
+              <a href="tel:+918209991955" class="member-link-btn" aria-label="Call Bhavik">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/bhavik-tak-0ba9a540b" target="_blank" class="member-link-btn"
+                aria-label="LinkedIn Bhavik">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a href="bhavik-portfolio/index.html" class="member-portfolio-btn" id="bhavikPortfolio" target="_blank" rel="noopener">
+                View Portfolio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Priyanshu -->
+        <div class="member-card animate-in" id="memberPriyanshu" style="--delay:0.15s">
+          <div class="member-card-glow"></div>
+          <div class="member-avatar-wrap">
+            <div class="member-avatar">
+              <div class="avatar-hex">PR</div>
+            </div>
+            <div class="member-status online"></div>
+          </div>
+          <div class="member-info">
+            <h3 class="member-name">Priyanshu Rajpurohit</h3>
+            <p class="member-role">C Programmer &amp; Algorithm Designer</p>
+            <p class="member-bio">First-year B.Tech student with a passion for algorithms, problem solving, and
+              competitive programming. Building strong fundamentals in CS.</p>
+            <div class="member-skills">
+              <span>C Programming</span><span>Algorithms</span><span>Flowcharts</span><span>Web Dev</span>
+            </div>
+            <div class="member-links">
+              <a href="https://github.com/priyanshu" target="_blank" class="member-link-btn"
+                aria-label="GitHub Priyanshu">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" />
+                </svg>
+              </a>
+              <a href="priyanshu-portfolio/index.html" class="member-portfolio-btn" id="priyanshuPortfolio" target="_blank" rel="noopener">
+                View Portfolio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Bhavishy -->
+        <div class="member-card animate-in" id="memberBhavishy" style="--delay:0.3s">
+          <div class="member-card-glow"></div>
+          <div class="member-avatar-wrap">
+            <div class="member-avatar">
+              <div class="avatar-hex">BS</div>
+            </div>
+            <div class="member-status online"></div>
+          </div>
+          <div class="member-info">
+            <h3 class="member-name">Bhavishy Sankhla</h3>
+            <p class="member-role">Data Science &amp; Python Developer</p>
+            <p class="member-bio">Aspiring data scientist building experience in Python, data analysis, and machine
+              learning fundamentals. Actively growing in the tech ecosystem.</p>
+            <div class="member-skills">
+              <span>Python</span><span>Data Science</span><span>JavaScript</span><span>ML Basics</span>
+            </div>
+            <div class="member-links">
+              <a href="https://www.linkedin.com/in/bhavishy-sankhla-976048307" target="_blank" class="member-link-btn"
+                aria-label="LinkedIn Bhavishy">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a href="mailto:07bhavishysankhla@gmail.com" class="member-link-btn" aria-label="Email Bhavishy">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
+              <a href="bhavishy-portfolio/index.html" class="member-portfolio-btn" id="bhavishyPortfolio" target="_blank" rel="noopener">
+                View Portfolio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ── INDIVIDUAL PROFILES ──────────────────────────────────── -->
+  <section id="profiles" class="section profiles-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Individual Portfolios</p>
+        <h2 class="section-title">Team <span class="gradient-text">Profiles</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Explore each member's individual skills, projects, and journey in detail.</p>
+      </div>
+      <!-- Tab Buttons -->
+      <div class="profile-tabs" id="profileTabs">
+        <button class="profile-tab active" data-tab="bhavik" id="tabBhavik">
+          <div class="ptab-avatar">BT</div>
+          <div class="ptab-info">
+            <span class="ptab-name">Bhavik Tak</span>
+            <span class="ptab-role">Frontend Developer & Designer</span>
+          </div>
+        </button>
+        <button class="profile-tab" data-tab="priyanshu" id="tabPriyanshu">
+          <div class="ptab-avatar">PR</div>
+          <div class="ptab-info">
+            <span class="ptab-name">Priyanshu Rajpurohit</span>
+            <span class="ptab-role">C Programmer & Algorithm Designer</span>
+          </div>
+        </button>
+        <button class="profile-tab" data-tab="bhavishy" id="tabBhavishy">
+          <div class="ptab-avatar">BS</div>
+          <div class="ptab-info">
+            <span class="ptab-name">Bhavishy Sankhla</span>
+            <span class="ptab-role">Data Science & Python Developer</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- ── BHAVIK PROFILE ── -->
+      <div class="profile-content active" id="tab-bhavik">
+        <div class="profile-hero animate-in">
+          <div class="profile-hero-avatar">
+            <div class="ph-hex">BT</div>
+            <div class="ph-rings"><div class="ph-ring r1"></div><div class="ph-ring r2"></div></div>
+          </div>
+          <div class="profile-hero-text">
+            <span class="profile-tag-label">Interactive Developer & Designer</span>
+            <h3 class="profile-name">Bhavik <span class="gradient-text">Tak</span></h3>
+            <p class="profile-bio-lead">Crafting <span class="gradient-text">Premium</span> Digital Masterpieces — Building high-end, responsive, and visually stunning web applications that combine clean code with luxurious aesthetics.</p>
+            <div class="profile-contact-row">
+              <a href="mailto:btak82333@gmail.com" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                btak82333@gmail.com
+              </a>
+              <a href="tel:+918209991955" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                +91 8209991955
+              </a>
+              <a href="https://www.linkedin.com/in/bhavik-tak-0ba9a540b" target="_blank" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/Bhavik0907" target="_blank" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="profile-stats-mini">
+            <div class="psm-item"><span class="psm-num">1</span><span class="psm-lbl">Yr Exp</span></div>
+            <div class="psm-item"><span class="psm-num">3</span><span class="psm-lbl">Projects</span></div>
+            <div class="psm-item"><span class="psm-num">2</span><span class="psm-lbl">Clients</span></div>
+          </div>
+        </div>
+        <div class="profile-body">
+          <!-- About -->
+          <div class="profile-panel animate-in">
+            <h4 class="panel-title"><span class="panel-dot"></span>About</h4>
+            <p>Hello! I am Bhavik, a developer and designer based in Jodhpur, India. I specialize in building digital experiences that are not only highly functional but visually captivating. By blending clean frontend code with robust architectural concepts, I create responsive, scalable web platforms that stand out. I focus on fine details, smooth micro-animations, and premium layouts to turn complex workflows into simple, elegant digital systems.</p>
+          </div>
+          <!-- Skills -->
+          <div class="profile-panel animate-in" style="--delay:.1s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Skills</h4>
+            <div class="profile-skills-grid">
+              <div class="pskill-category">
+                <h5>Frontend Engineering</h5>
+                <div class="pskill-bars">
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>HTML5 / CSS3 / SCSS</span><span class="pskill-pct">95%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:95%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>JavaScript (ES6+)</span><span class="pskill-pct">90%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:90%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>React.js & Next.js</span><span class="pskill-pct">85%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:85%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>Tailwind CSS</span><span class="pskill-pct">90%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:90%"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="pskill-category">
+                <h5>Backend & Utilities</h5>
+                <div class="pskill-bars">
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>Node.js & Express</span><span class="pskill-pct">80%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:80%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>Databases (MongoDB / SQL)</span><span class="pskill-pct">75%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:75%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>Git & Deployment (AWS/Vercel)</span><span class="pskill-pct">85%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:85%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>Figma & UI/UX Design</span><span class="pskill-pct">80%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:80%"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Projects -->
+          <div class="profile-panel animate-in" style="--delay:.2s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Projects</h4>
+            <div class="profile-projects-grid">
+              <div class="pp-card">
+                <div class="pp-card-top">
+                  <div class="pp-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+                  <span class="pp-tag">Web Development</span>
+                </div>
+                <h5>Zenith Creative Studio</h5>
+                <p>A premium portfolio layout for a high-end design agency featuring custom grids, parallax scroll effects, and smooth reveal animations.</p>
+                <div class="pp-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              </div>
+              <div class="pp-card">
+                <div class="pp-card-top">
+                  <div class="pp-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                  <span class="pp-tag">Web Development</span>
+                </div>
+                <h5>Aurelia Wealth Portal</h5>
+                <p>A luxury financial management interface featuring custom tab animations, live search filtering, and dynamic gold accent styling.</p>
+                <div class="pp-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              </div>
+              <div class="pp-card">
+                <div class="pp-card-top">
+                  <div class="pp-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                  <span class="pp-tag">Web Development</span>
+                </div>
+                <h5>Chronos Timepiece Customizer</h5>
+                <p>An interactive luxury timepiece configurator allowing users to dynamically customize dial colors, bezels, and bands in real time.</p>
+                <div class="pp-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PRIYANSHU PROFILE ── -->
+      <div class="profile-content" id="tab-priyanshu">
+        <div class="profile-hero animate-in">
+          <div class="profile-hero-avatar">
+            <div class="ph-hex" style="background:var(--gradient2)">PR</div>
+            <div class="ph-rings"><div class="ph-ring r1" style="border-color:rgba(253,121,168,.3)"></div><div class="ph-ring r2" style="border-color:rgba(253,121,168,.15)"></div></div>
+          </div>
+          <div class="profile-hero-text">
+            <span class="profile-tag-label">C Programmer & Algorithm Designer</span>
+            <h3 class="profile-name">Priyanshu <span class="gradient-text">Rajpurohit</span></h3>
+            <p class="profile-bio-lead">B.Tech Student | <span class="gradient-text">C Programmer</span> | Competitive Coder — First-year B.Tech student with a passion for algorithms, problem solving, and competitive programming. Building strong fundamentals in CS.</p>
+            <div class="profile-contact-row">
+              <a href="mailto:preanshurajpurohit123@gmail.com" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                preanshurajpurohit123@gmail.com
+              </a>
+              <a href="https://www.linkedin.com/in/priyanshu-rajpurohit-aa1494416" target="_blank" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/preanshurajpurohit123-lab" target="_blank" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"/></svg>
+                GitHub
+              </a>
+              <span class="pcontact-chip static">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Jodhpur, Rajasthan
+              </span>
+            </div>
+          </div>
+          <div class="profile-stats-mini">
+            <div class="psm-item"><span class="psm-num">1st</span><span class="psm-lbl">Year</span></div>
+            <div class="psm-item"><span class="psm-num">3</span><span class="psm-lbl">Projects</span></div>
+            <div class="psm-item"><span class="psm-num">CSE</span><span class="psm-lbl">Branch</span></div>
+          </div>
+        </div>
+        <div class="profile-body">
+          <!-- About -->
+          <div class="profile-panel animate-in">
+            <h4 class="panel-title"><span class="panel-dot"></span>About</h4>
+            <p>I'm a first-year B.Tech student at <strong>Lachoo Memorial College of Science & Technology</strong> with a strong passion for programming and problem-solving. With a foundation in <strong>C programming</strong> and competitive exam preparation, I'm dedicated to building strong fundamentals and developing practical coding skills. My journey is driven by curiosity, persistence, and a commitment to continuous learning in the world of technology.</p>
+            <div class="profile-info-cards">
+              <div class="pic-card">
+                <h6>Education</h6>
+                <p><strong>B.Tech</strong> — 2025–2029<br>Lachoo Memorial College</p>
+              </div>
+              <div class="pic-card">
+                <h6>Year</h6>
+                <p><strong>First Year</strong><br>Computer Science</p>
+              </div>
+              <div class="pic-card">
+                <h6>Location</h6>
+                <p><strong>Jodhpur</strong><br>Rajasthan, India</p>
+              </div>
+            </div>
+          </div>
+          <!-- Skills -->
+          <div class="profile-panel animate-in" style="--delay:.1s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Technical Skills</h4>
+            <div class="profile-skill-cards">
+              <div class="psc-item">
+                <div class="psc-icon">💻</div>
+                <h5>Programming</h5>
+                <p>C Programming — Fundamentals, Loops, Conditionals, Arrays</p>
+              </div>
+              <div class="psc-item">
+                <div class="psc-icon">🧠</div>
+                <h5>Concepts</h5>
+                <p>Algorithms, Flowcharts, Basic Computer Networking</p>
+              </div>
+              <div class="psc-item">
+                <div class="psc-icon">🔧</div>
+                <h5>Tools</h5>
+                <p>GitHub, Text Editors, Design Tools</p>
+              </div>
+              <div class="psc-item">
+                <div class="psc-icon">📊</div>
+                <h5>Software</h5>
+                <p>MS Excel, Basic Web Development, Tally</p>
+              </div>
+            </div>
+          </div>
+          <!-- Projects -->
+          <div class="profile-panel animate-in" style="--delay:.2s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Projects</h4>
+            <div class="profile-projects-grid">
+              <div class="pp-card">
+                <div class="pp-card-top">
+                  <div class="pp-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                  <span class="pp-tag">C Programming</span>
+                </div>
+                <h5>C Programming Projects</h5>
+                <p>Developed basic programs implementing loops, conditionals, and arrays — building strong fundamentals in algorithmic thinking.</p>
+                <div class="pp-tech"><span>C</span><span>Algorithms</span></div>
+              </div>
+              <div class="pp-card">
+                <div class="pp-card-top">
+                  <div class="pp-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+                  <span class="pp-tag">Logic Design</span>
+                </div>
+                <h5>Algorithm & Flowcharts</h5>
+                <p>Created detailed algorithms and flowcharts for efficient problem-solving across various computational scenarios.</p>
+                <div class="pp-tech"><span>Logic</span><span>Design</span></div>
+              </div>
+              <div class="pp-card">
+                <div class="pp-card-top">
+                  <div class="pp-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+                  <span class="pp-tag">Web Frontend</span>
+                </div>
+                <h5>Web Development</h5>
+                <p>Exploring HTML, CSS, and JavaScript to build interactive and responsive web experiences from scratch.</p>
+                <div class="pp-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              </div>
+            </div>
+          </div>
+          <!-- Activities -->
+          <div class="profile-panel animate-in" style="--delay:.3s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Activities & Achievements</h4>
+            <div class="profile-activities">
+              <div class="pact-item">
+                <span class="pact-icon">🎓</span>
+                <div>
+                  <h6>Engineers Day Participation</h6>
+                  <p>Active participant in college Engineers Day celebrations and technical events.</p>
+                </div>
+              </div>
+              <div class="pact-item">
+                <span class="pact-icon">📜</span>
+                <div>
+                  <h6>Certifications</h6>
+                  <p>Seeking skill-building certifications in RSCIT, MS Excel, and Tally.</p>
+                </div>
+              </div>
+              <div class="pact-item">
+                <span class="pact-icon">💪</span>
+                <div>
+                  <h6>Competitive Coding</h6>
+                  <p>Active in programming practice and competitive exam preparation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── BHAVISHY PROFILE ── -->
+      <div class="profile-content" id="tab-bhavishy">
+        <div class="profile-hero animate-in">
+          <div class="profile-hero-avatar">
+            <div class="ph-hex" style="background:linear-gradient(135deg,#00cec9,#6c5ce7)">BS</div>
+            <div class="ph-rings"><div class="ph-ring r1" style="border-color:rgba(0,206,201,.3)"></div><div class="ph-ring r2" style="border-color:rgba(0,206,201,.15)"></div></div>
+          </div>
+          <div class="profile-hero-text">
+            <span class="profile-tag-label">Data Science & Python Developer</span>
+            <h3 class="profile-name">Bhavishy <span class="gradient-text">Sankhla</span></h3>
+            <p class="profile-bio-lead">Aspiring <span class="gradient-text">Data Scientist</span> building experience in Python, data analysis, and machine learning fundamentals. Actively growing in the tech ecosystem and exploring real-world data-driven solutions.</p>
+            <div class="profile-contact-row">
+              <a href="mailto:07bhavishysankhla@gmail.com" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                07bhavishysankhla@gmail.com
+              </a>
+              <a href="https://www.linkedin.com/in/bhavishy-sankhla-976048307" target="_blank" class="pcontact-chip">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+              <span class="pcontact-chip static">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Jodhpur, Rajasthan, India
+              </span>
+            </div>
+          </div>
+          <div class="profile-stats-mini">
+            <div class="psm-item"><span class="psm-num">1st</span><span class="psm-lbl">Year</span></div>
+            <div class="psm-item"><span class="psm-num">DS</span><span class="psm-lbl">Focus</span></div>
+            <div class="psm-item"><span class="psm-num">CSE</span><span class="psm-lbl">Branch</span></div>
+          </div>
+        </div>
+        <div class="profile-body">
+          <!-- About -->
+          <div class="profile-panel animate-in">
+            <h4 class="panel-title"><span class="panel-dot"></span>About</h4>
+            <div class="profile-about-3col">
+              <div class="pa3-card">
+                <div class="pa3-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 10-16 0"/></svg></div>
+                <h5>Profile</h5>
+                <p>Just a student for now, actively building experience in data science and high-level computer languages, exploring opportunities to grow into a strong computer science engineer and problem solver.</p>
+              </div>
+              <div class="pa3-card">
+                <div class="pa3-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M12 2L2 7l10 5 10-5-10-5zm0 7l-10 5 10 5 10-5-10-5z"/></svg></div>
+                <h5>Objective</h5>
+                <p>To develop a solid foundation in computer science and data science, complete a B.Tech in CSE, and contribute to impactful software and data-driven projects in the industry.</p>
+              </div>
+              <div class="pa3-card">
+                <div class="pa3-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                <h5>Drive</h5>
+                <p>Passionate about solving real-world problems through code, following tech communities like Apna College & Unstop, and exploring the ever-evolving field of data science.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Skills -->
+          <div class="profile-panel animate-in" style="--delay:.1s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Skills</h4>
+            <div class="profile-skills-grid">
+              <div class="pskill-category">
+                <h5>Programming</h5>
+                <div class="pskill-bars">
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>Python</span><span class="pskill-pct">75%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:75%"></div></div>
+                  </div>
+                  <div class="pskill-item">
+                    <div class="pskill-info"><span>JavaScript</span><span class="pskill-pct">65%</span></div>
+                    <div class="pskill-bar"><div class="pskill-fill" style="--w:65%"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="pskill-category">
+                <h5>Data & CS Fundamentals</h5>
+                <div class="pskill-tags">
+                  <span>Data Analysis</span><span>Statistics</span><span>Machine Learning</span>
+                  <span>Problem Solving</span><span>Algorithms</span><span>Data Structures</span>
+                </div>
+              </div>
+              <div class="pskill-category">
+                <h5>Tools & Platforms</h5>
+                <div class="pskill-tags">
+                  <span>VS Code</span><span>PyCharm</span><span>Git & GitHub</span>
+                  <span>Apna College</span><span>Unstop</span><span>Jupyter</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Education -->
+          <div class="profile-panel animate-in" style="--delay:.2s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Education & Background</h4>
+            <div class="profile-timeline">
+              <div class="ptl-item">
+                <div class="ptl-dot"><div class="ptl-dot-inner"></div></div>
+                <div class="ptl-card">
+                  <span class="ptl-date">Aug 2025 – May 2029 (Expected)</span>
+                  <h5>B.Tech — Computer Science Engineering</h5>
+                  <p class="ptl-org">Lachoo Memorial College of Science & Tech</p>
+                  <p class="ptl-loc">Jodhpur, Rajasthan, India</p>
+                  <div class="ptl-badges"><span>CSE</span><span>Data Science</span><span>Current</span></div>
+                </div>
+              </div>
+              <div class="ptl-item">
+                <div class="ptl-dot"><div class="ptl-dot-inner"></div></div>
+                <div class="ptl-card">
+                  <span class="ptl-date">Completed</span>
+                  <h5>School Education</h5>
+                  <p class="ptl-org">St. Paul's School</p>
+                  <p class="ptl-loc">Jodhpur, Rajasthan, India</p>
+                  <div class="ptl-badges"><span>Science Stream</span><span>Foundation</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Interests -->
+          <div class="profile-panel animate-in" style="--delay:.3s">
+            <h4 class="panel-title"><span class="panel-dot"></span>Interests</h4>
+            <div class="profile-interests-grid">
+              <div class="pint-card">
+                <div class="pint-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0 0h18"/></svg></div>
+                <h5>Data Science & Analytics</h5>
+                <p>Exploring patterns in data to extract meaningful insights and drive decisions.</p>
+              </div>
+              <div class="pint-card">
+                <div class="pint-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                <h5>Software Engineering</h5>
+                <p>Building scalable, elegant solutions to complex real-world problems.</p>
+              </div>
+              <div class="pint-card">
+                <div class="pint-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                <h5>New Technologies</h5>
+                <p>Continuously learning new languages and frameworks to stay ahead of the curve.</p>
+              </div>
+              <div class="pint-card">
+                <div class="pint-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+                <h5>Tech Communities</h5>
+                <p>Engaging with Apna College, Unstop, and data science communities for collaborative growth.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ── PROJECTS ────────────────────────────────────────────── -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We've Built</p>
+        <h2 class="section-title">Our <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card animate-in" id="proj1">
+          <div class="project-card-top">
+            <div class="project-num">01</div>
+            <div class="project-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+          </div>
+          <h3>Business Portfolio Hub</h3>
+          <p>A unified business portfolio website showcasing our team's individual skills, combined projects, and IBM AI
+            certifications — this very site.</p>
+          <div class="project-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-status live">● Live</span>
+            <a href="#team" class="project-cta">Explore →</a>
+          </div>
+        </div>
+        <div class="project-card animate-in" id="proj2" style="--delay:0.1s">
+          <div class="project-card-top">
+            <div class="project-num">02</div>
+            <div class="project-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+            </div>
+          </div>
+          <h3>CampusFix Platform</h3>
+          <p>Smart campus issue-reporting and resolution system connecting students with college administration for
+            faster infrastructure fixes.</p>
+          <div class="project-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Campus Tech</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-status inprogress">● In Progress</span>
+            <a href="#campusfix" class="project-cta">Learn More →</a>
+          </div>
+        </div>
+        <div class="project-card animate-in" id="proj3" style="--delay:0.2s">
+          <div class="project-card-top">
+            <div class="project-num">03</div>
+            <div class="project-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M23 7l-7 5 7 5V7z" />
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+              </svg>
+            </div>
+          </div>
+          <h3>Campus Voice</h3>
+          <p>A dynamic platform for students to share thoughts, ideas, and feedback with their college community. Amplifying student voices one post at a time.</p>
+          <div class="project-tech">
+            <span>Web Platform</span><span>Community</span><span>Student Engagement</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-status live">● Completed</span>
+            <a href="https://campus-voice-jisv.onrender.com" target="_blank" rel="noopener" class="project-cta">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ── CAMPUSFIX ───────────────────────────────────────────── -->
+  <section id="campusfix" class="section campusfix-section">
+    <div class="campusfix-bg-glow"></div>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Featured Project</p>
+        <h2 class="section-title">Campus<span class="gradient-text">Fix</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="campusfix-hero">
+        <div class="campusfix-info animate-in">
+          <div class="cf-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+            Campus Technology
+          </div>
+          <h3>Smart Campus Issue Resolution System</h3>
+          <p>CampusFix is a student-built web platform designed to bridge the gap between students and college
+            administration at Lachoo Memorial College. Students can report infrastructure issues, maintenance problems,
+            and campus concerns through a simple, intuitive interface — and track resolution progress in real time.</p>
+          <div class="cf-features">
+            <div class="cf-feature">
+              <div class="cf-feat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div>
+                <h4>Report Issues Instantly</h4>
+                <p>Submit campus problems — broken equipment, infrastructure, safety — with photos and location details.
+                </p>
+              </div>
+            </div>
+            <div class="cf-feature">
+              <div class="cf-feat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                </svg>
+              </div>
+              <div>
+                <h4>Track Resolution Progress</h4>
+                <p>Real-time status updates as administration acknowledges and resolves reported issues.</p>
+              </div>
+            </div>
+            <div class="cf-feature">
+              <div class="cf-feat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                </svg>
+              </div>
+              <div>
+                <h4>Community Voting</h4>
+                <p>Students can upvote issues to prioritize high-impact problems, ensuring the most critical ones are
+                  solved first.</p>
+              </div>
+            </div>
+            <div class="cf-feature">
+              <div class="cf-feat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M9 9h6M9 13h6M9 17h4" />
+                </svg>
+              </div>
+              <div>
+                <h4>Admin Dashboard</h4>
+                <p>A dedicated admin panel for college management to view, assign, and close reported issues
+                  efficiently.</p>
+              </div>
+            </div>
+          </div>
+          <div class="cf-tech-stack">
+            <span class="cf-tech">HTML5</span>
+            <span class="cf-tech">CSS3</span>
+            <span class="cf-tech">JavaScript</span>
+            <span class="cf-tech">Responsive UI</span>
+            <span class="cf-tech">Campus Portal</span>
+          </div>
+        </div>
+        <div class="campusfix-preview animate-in" style="--delay:0.2s">
+          <div class="cf-phone-mockup">
+            <div class="cf-phone-screen">
+              <div class="cf-app-header">
+                <div class="cf-app-logo">
+                  <span>🏛️</span> CampusFix
+                </div>
+                <div class="cf-notif">3</div>
+              </div>
+              <div class="cf-app-body">
+                <p class="cf-app-greeting">Hello, Student 👋</p>
+                <div class="cf-issue-card reported">
+                  <div class="cf-issue-dot"></div>
+                  <div>
+                    <strong>Broken Projector</strong>
+                    <p>Lab 3B — Reported 2h ago</p>
+                  </div>
+                  <span class="cf-badge-status">Open</span>
+                </div>
+                <div class="cf-issue-card progress">
+                  <div class="cf-issue-dot"></div>
+                  <div>
+                    <strong>Wi-Fi Outage</strong>
+                    <p>Block A — In Progress</p>
+                  </div>
+                  <span class="cf-badge-status">WIP</span>
+                </div>
+                <div class="cf-issue-card resolved">
+                  <div class="cf-issue-dot"></div>
+                  <div>
+                    <strong>Water Leakage</strong>
+                    <p>Canteen — Resolved ✓</p>
+                  </div>
+                  <span class="cf-badge-status">Done</span>
+                </div>
+                <button class="cf-report-btn">+ Report New Issue</button>
+              </div>
+            </div>
+          </div>
+          <div class="cf-glow-orb"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ── IBM AI COURSES ─────────────────────────────────────── -->
+  <section id="ibm" class="section ibm-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Certified Learning</p>
+        <h2 class="section-title">IBM <span class="gradient-text">AI Courses</span></h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Our team is actively pursuing IBM's industry-leading AI and data science certification
+          programs through IBM SkillsBuild and Coursera, building future-ready skills.</p>
+      </div>
+      <div class="ibm-featured-badge animate-in">
+        <div class="ibm-logo-wrap">
+          <svg width="48" height="20" viewBox="0 0 80 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect y="6" width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect y="12" width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect y="18" width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect y="24" width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect x="16" width="16" height="4" rx="1" fill="#0F62FE" />
+            <rect x="16" y="12" width="16" height="4" rx="1" fill="#0F62FE" />
+            <rect x="16" y="24" width="16" height="4" rx="1" fill="#0F62FE" />
+            <rect x="36" width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect x="36" y="6" width="16" height="4" rx="1" fill="#0F62FE" />
+            <rect x="36" y="12" width="12" height="4" rx="1" fill="#0F62FE" />
+            <rect x="36" y="18" width="16" height="4" rx="1" fill="#0F62FE" />
+            <rect x="36" y="24" width="12" height="4" rx="1" fill="#0F62FE" />
+          </svg>
+          <span class="ibm-label">SkillsBuild &amp; Coursera Certified</span>
+        </div>
+        <p>Advancing in the AI revolution with IBM's globally recognized professional programs</p>
+      </div>
+      <div class="ibm-courses-grid">
+        <div class="ibm-course-card animate-in" id="ibmCourse1">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon ai-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 0v20M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Beginner</div>
+          </div>
+          <h3>Introduction to Artificial Intelligence (AI)</h3>
+          <p>Explore AI concepts, applications, and implications for the modern world. Covers machine learning, neural
+            networks, and responsible AI.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 4 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse2" style="--delay:0.08s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon ds-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Beginner</div>
+          </div>
+          <h3>What is Data Science?</h3>
+          <p>Understand the data science lifecycle, key roles, methodologies and how data scientists deliver value
+            across industries.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 3 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse3" style="--delay:0.16s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon ml-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0 0h18" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Intermediate</div>
+          </div>
+          <h3>Machine Learning with Python</h3>
+          <p>Hands-on machine learning course covering regression, classification, clustering, and evaluation using
+            Python and scikit-learn.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 6 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse4" style="--delay:0.24s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon py-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Beginner</div>
+          </div>
+          <h3>Python for Data Science, AI &amp; Development</h3>
+          <p>Master Python programming fundamentals, data structures, APIs, and libraries like Pandas and NumPy for data
+            science.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 5 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse5" style="--delay:0.32s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon dl-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Intermediate</div>
+          </div>
+          <h3>Deep Learning Fundamentals</h3>
+          <p>Explore neural network architectures, backpropagation, convolutional neural networks, and deployment with
+            IBM Watson Studio.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 8 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse6" style="--delay:0.4s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon nlp-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Intermediate</div>
+          </div>
+          <h3>Natural Language Processing &amp; Text Analytics</h3>
+          <p>Learn to process, analyze, and extract insights from text data using NLP techniques and IBM Watson NLU
+            APIs.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 5 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse7" style="--delay:0.48s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon cv-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Advanced</div>
+          </div>
+          <h3>Computer Vision &amp; Image Recognition</h3>
+          <p>Build image classifiers, object detectors, and face recognition systems using TensorFlow and IBM's AI
+            tools.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 6 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+        <div class="ibm-course-card animate-in" id="ibmCourse8" style="--delay:0.56s">
+          <div class="ibm-course-header">
+            <div class="ibm-course-icon gen-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <div class="ibm-course-level">Advanced</div>
+          </div>
+          <h3>Generative AI: Prompt Engineering Basics</h3>
+          <p>Master the art of prompt engineering for large language models, ChatGPT, and generative AI tools to boost
+            productivity.</p>
+          <div class="ibm-course-meta">
+            <span>🕐 4 Weeks</span>
+            <span>📜 Certificate</span>
+            <span>🏢 IBM</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- ── CONTACT ─────────────────────────────────────────────── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Let's Collaborate</p>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left animate-in">
+          <h3>Have a project idea? Let's build it together.</h3>
+          <p>We're a passionate team of B.Tech students from Lachoo Memorial College, always eager to collaborate,
+            learn, and create impactful technology solutions.</p>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </div>
+              <div>
+                <h4>College</h4>
+                <p>Lachoo Memorial College of Science &amp; Technology, Jodhpur, Rajasthan</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <h4>Contact Bhavik</h4>
+                <p>btak82333@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <h4>Contact Bhavishy</h4>
+                <p>07bhavishysankhla@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <h4>Mobile</h4>
+                <p><a href="tel:8209991955">8209991955</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right animate-in" style="--delay:0.2s">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfName">Your Name</label>
+                <input type="text" id="cfName" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="cfEmail">Email Address</label>
+                <input type="email" id="cfEmail" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cfSubject">Subject</label>
+              <input type="text" id="cfSubject" name="subject" placeholder="Project Collaboration / Inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="cfMessage">Message</label>
+              <textarea id="cfMessage" name="message" rows="5" placeholder="Tell us about your idea or project..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-w" id="cfSubmit">
+              <span id="cfBtnText">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <div class="form-feedback" id="cfFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ── FOOTER ──────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">[LMC<span class="accent">TECH</span>]</span>
+        <p>B.Tech Students · Lachoo Memorial College · Jodhpur, Rajasthan</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#team">Team</a>
+        <a href="#profiles">Profiles</a>
+        <a href="#projects">Projects</a>
+        <a href="#campusfix">CampusFix</a>
+        <a href="#ibm">IBM AI</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-portfolio-links">
+        <p>Individual Portfolios</p>
+        <a href="bhavik-portfolio/index.html" target="_blank" rel="noopener">Bhavik Tak</a>
+        <a href="priyanshu-portfolio/index.html" target="_blank" rel="noopener">Priyanshu Rajpurohit</a>
+        <a href="bhavishy-portfolio/index.html" target="_blank" rel="noopener">Bhavishy Sankhla</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 LMC Tech Crew · All rights reserved · Built with passion from Jodhpur</p>
+      <a href="#home" class="back-to-top" id="backTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="18 15 12 9 6 15" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
